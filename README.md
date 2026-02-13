@@ -1,5 +1,20 @@
 # 📁 SMB/Samba Server
 
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
+
 **Container:** `smb-server`  
 **Stack:** Samba  
 **Propósito:** Compartilhamento de arquivos Windows/macOS
@@ -52,11 +67,71 @@ smb-server:
 
 ```powershell
 # Map network drive
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 net use Z: \\nas.local\photos /user:renan password
 
 # Ou via GUI
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 # Windows Explorer → This PC → Map Network Drive
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 # \\nas.local\photos
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 ```
 
 ---
@@ -65,11 +140,86 @@ net use Z: \\nas.local\photos /user:renan password
 
 ```bash
 # Finder → Go → Connect to Server
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 # smb://nas.local/photos
 
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
+
 # Time Machine backup
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 # System Preferences → Time Machine → Select Disk
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 # \\nas.local\timemachine
+
+## 🔗 Navegação
+
+**[🏠 AslamSys](https://github.com/AslamSys)** → **[📚 _system](https://github.com/AslamSys/_system)** → **[📂 NAS (RPi 5 8GB)](https://github.com/AslamSys/_system/blob/main/hardware/nas/README.md)** → **nas-smb-server**
+
+### Containers Relacionados (nas)
+- [nas-brain](https://github.com/AslamSys/nas-brain)
+- [nas-file-sync](https://github.com/AslamSys/nas-file-sync)
+- [nas-photo-backup](https://github.com/AslamSys/nas-photo-backup)
+- [nas-object-storage](https://github.com/AslamSys/nas-object-storage)
+- [nas-deduplication](https://github.com/AslamSys/nas-deduplication)
+- [nas-backup-manager](https://github.com/AslamSys/nas-backup-manager)
+- [nas-media-indexer](https://github.com/AslamSys/nas-media-indexer)
+
+---
 ```
 
 ---
